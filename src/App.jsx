@@ -89,7 +89,7 @@ export default function Portfolio() {
     },
     {
       title: "Oracle Associate AI Agent Certification",
-      month: "2025",
+      month: "2026",
       category: "AI Certification",
       badge: "Oracle Certified",
       pdf: oracleAiCert,
@@ -98,7 +98,7 @@ export default function Portfolio() {
     },
     {
       title: "Understanding Agentic AI",
-      month: "2024",
+      month: "2026",
       category: "AI Certification",
       badge: "Agentic AI",
       pdf: agenticAiCert,
@@ -107,7 +107,7 @@ export default function Portfolio() {
     },
     {
       title: "Closing the AI Value Gap: Agentic Automation",
-      month: "2025",
+      month: "2026",
       category: "AI Certification",
       badge: "Agentic Automation",
       pdf: aiValueGapCert,
@@ -125,7 +125,7 @@ export default function Portfolio() {
     },
     {
       title: "Model Context Protocol (MCP) Certification",
-      month: "2025",
+      month: "2026",
       category: "MCP Certification",
       badge: "MCP Certified",
       pdf: mcpCertJpg,
@@ -134,7 +134,7 @@ export default function Portfolio() {
     },
     {
       title: "Fundamental MCP Certification",
-      month: "2025",
+      month: "2026",
       category: "MCP Certification",
       badge: "MCP Foundations",
       pdf: fundMcpCertJpg,
@@ -143,7 +143,7 @@ export default function Portfolio() {
     },
     {
       title: "Fundamental Agent Certification",
-      month: "2025",
+      month: "2026",
       category: "AI Certification",
       badge: "Agent Systems",
       pdf: fundAgentCertJpg,
