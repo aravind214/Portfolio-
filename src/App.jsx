@@ -345,15 +345,15 @@ export default function Portfolio() {
             initial={{ opacity: 0, x: -60 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 1 }}
-            className="relative h-[500px] lg:h-[720px]"
+            className="relative w-full h-full min-h-[450px] overflow-hidden flex"
           >
             <img
               src={profileImage}
               alt="Profile"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-top min-h-full"
             />
 
-            <div className="absolute inset-0 bg-black/20"></div>
+            <div className="absolute inset-0 bg-black/15"></div>
           </motion.div>
 
           {/* Right */}
@@ -442,7 +442,7 @@ export default function Portfolio() {
                 </p>
 
                 <h3 className="text-2xl font-bold text-green-400">
-                  Gen AI • OCR
+                  Gen AI • Agentic AI 
                 </h3>
               </div>
             </div>
